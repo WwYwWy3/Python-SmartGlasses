@@ -15,7 +15,6 @@ lan-qr.png
 
 # 数据目录（按需提交）
 unknown_faces/
-faces/*/
 !faces/README.txt
 
 # 系统
