@@ -1,0 +1,23 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 虚拟环境
+.venv/
+venv/
+
+# 运行期产物
+.smoke/
+build/
+dist/
+*.spec
+lan-qr.png
+
+# 数据目录（按需提交）
+unknown_faces/
+faces/*/
+!faces/README.txt
+
+# 系统
+.DS_Store
+Thumbs.db

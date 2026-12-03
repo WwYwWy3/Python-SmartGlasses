@@ -1,0 +1,16 @@
+# SmartGlasses 桌面端依赖
+# 建议 Python 3.10 / 3.11 / 3.12（PyQt5 对 3.13+ 的轮子支持滞后）
+
+# --- 图形界面 ---
+PyQt5>=5.15.9,<5.16
+
+# --- 图像 / 推理 ---
+numpy>=1.24,<3
+opencv-python>=4.8,<5
+Pillow>=9.5
+onnxruntime>=1.15,<2
+insightface>=0.7.3
+
+# --- 可选 ---
+# 局域网二维码按钮需要；不装则按钮会提示
+# qrcode[pil]>=7.4

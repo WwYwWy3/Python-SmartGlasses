@@ -1,0 +1,44 @@
+{
+  "version": 1,
+  "camera": {
+    "source_type": "droidcam",
+    "source_value": "",
+    "scan_timeout": 0.25,
+    "capture_width": 0
+  },
+  "inference": {
+    "model": "buffalo_l",
+    "model_root": "~/.insightface",
+    "det_size": 320,
+    "det_thresh": 0.5,
+    "min_face": 40,
+    "threads": 4,
+    "analysis_fps": 3.0
+  },
+  "recognition": {
+    "match_thresh": 0.35,
+    "match_margin": 0.1
+  },
+  "display": {
+    "preview_width": 960,
+    "ui_fps": 30,
+    "sync_views": false
+  },
+  "lan": {
+    "enabled": false,
+    "fps": 10.0,
+    "port": 8090,
+    "bind": "0.0.0.0"
+  },
+  "unknown": {
+    "enabled": true,
+    "dir": "unknown_faces",
+    "interval": 3.0,
+    "dedupe": 0.45
+  },
+  "storage": {
+    "library": "faces",
+    "cache_dir": "~/.cache/smartglasses",
+    "use_cache": true
+  }
+}
