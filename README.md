@@ -12,11 +12,8 @@ conda activate smartglasses
 pip install -r requirements.txt
 python run.py
 ```
-
-首次启动会后台下载 `buffalo_l` 模型；**窗口会先出来**，不用等模型。
-
-> 装完仍提示缺少依赖（`pip list` 里却有）？先跑 `python run.py --doctor`，
-> 它会告诉你到底用的是哪个 Python、哪个依赖 import 失败、为什么。
+注意手机和电脑要下载DroidCam软件是一个免费的局域网内部实时视频流传输的软件
+建议使用windows wsl
 
 详细步骤、配置项与排错见 **[运行方法.md](运行方法.md)**。
 
